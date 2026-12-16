@@ -1,0 +1,95 @@
+.ho {
+  background-color: rgb(51, 63, 170);
+  color: white;
+  text-align: center;
+  padding-top: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 20xp;
+  width: 70%;
+  margin: auto;
+}
+.Me {
+  color: rgb(1, 1, 27);
+  background-color: rgb(237, 238, 238);
+  padding-top: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 20xp;
+  width: 70%;
+  border-radius: 8px;
+  display: line-block;
+  margin: auto;
+}
+img {
+  border-radius: 80px;
+  display:table-caption;
+}
+.skil {
+  color: rgb(1, 1, 27);
+  background-color: rgb(237, 238, 238);
+  padding-top: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 20xp;
+  width: 70%;
+  border-radius: 8px;
+  display: line-block;
+  margin: auto;
+ display: block;
+ unicode-bidi: isolate;
+}
+
+
+.experi {
+  color: rgb(1, 1, 27);
+  background-color: rgb(237, 238, 238);
+  padding-top: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 20xp;
+  width: 70%;
+  border-radius: 8px;
+  display: line-block;
+  margin: auto;
+}
+
+.front {
+  color: rgb(1, 1, 27);
+  background-color: rgb(237, 238, 238);
+  padding-top: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 20xp;
+  width: 70%;
+  border-radius: 8px;
+  display: line-block;
+  margin: auto;
+}
+
+.contact {
+  color: rgb(249, 249, 250);
+  background-color: rgb(51, 63, 170);
+  padding-top: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 20xp;
+  width: 70%;
+  border-radius: 8px;
+  display: line-block;
+  margin: auto;
+}
+
+.min {
+  color: rgb(249, 249, 250);
+  background-color: rgba(2, 0, 10, 0.966);
+  padding-top: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 20xp;
+  width: 70%;
+  height: 70px;
+  border-radius: 8px;
+  display: line-block;
+  margin: auto;
+}
